@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第一篇文章：你好，博客！ — 我的博客</title>
+  <meta name="description" content="开启一个新的博客，总结近期的思考与收获。">
+  <link rel="canonical" href="/blog/posts/first-post.html">
+  <link rel="icon" type="image/svg+xml" href="/blog/assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/blog/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="第一篇文章：你好，博客！">
+  <meta property="og:description" content="开启一个新的博客，总结近期的思考与收获。">
+  <meta property="og:url" content="/blog/posts/first-post.html">
+  <meta property="og:image" content="/blog/assets/profile.jpg">
+  <link rel="stylesheet" href="/blog/styles.css">
+  <script defer src="/blog/main.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner" role="navigation" aria-label="主导航">
+      <a class="brand" href="/blog/">
+        <img src="/blog/assets/profile.jpg" alt="头像" width="40" height="40" loading="eager">
+        <span class="title">
+          <strong>我的博客</strong>
+          <span>记录技术与生活</span>
+        </span>
+      </a>
+      <nav class="primary-nav">
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="打开菜单">☰</button>
+        <div id="menu" class="menu" role="menubar">
+          <a role="menuitem" href="/blog/">首页</a>
+          <a role="menuitem" href="/blog/about.html">关于</a>
+          <a role="menuitem" href="/blog/contact.html">联系</a>
+          <a role="menuitem" href="/blog/rss.xml">RSS</a>
+          <button id="theme-toggle" class="icon-btn" aria-label="切换主题">☀️</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <article class="article" itemscope itemtype="https://schema.org/Article">
+      <header>
+        <h1 itemprop="headline">第一篇文章：你好，博客！</h1>
+        <p class="meta">
+          <time datetime="2024-08-18" itemprop="datePublished">2024-08-18</time>
+          <span class="post-tags">
+            <span class="post-tag">随笔</span>
+            <span class="post-tag">生活</span>
+          </span>
+        </p>
+      </header>
+      <div class="content" itemprop="articleBody">
+        <p>你好，世界！这是我的第一篇博客文章。我希望把这里作为一个长期更新的空间，记录日常的学习、思考与创作。</p>
+        <p>这个站点的目标很简单：保持简洁、快速、可读。技术上尽量使用原生能力，避免多余的依赖；设计上强调排版与可访问性，确保每个人都能舒适地阅读。</p>
+        <h2>为什么开始写作？</h2>
+        <p>当我们把想法写下来，就会迫使自己更清晰地表达，从而发现知识的盲点。写作既是分享，也是自我学习的一部分。</p>
+        <h2>接下来会写些什么？</h2>
+        <ul>
+          <li>前端与设计相关的实践与总结</li>
+          <li>开发效率、工作流程与工具</li>
+          <li>生活中的观察与思考</li>
+        </ul>
+        <p>谢谢你的阅读！如果你愿意，欢迎通过 <a href="/blog/rss.xml">RSS 订阅</a> 关注更新。</p>
+      </div>
+      <nav class="post-nav" aria-label="文章导航">
+        <a href="/blog/" rel="up">← 返回首页</a>
+        <a href="/blog/posts/second-post.html" rel="next">下一篇：用原生技术写博客 →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row">
+      <span>© <span id="year"></span> 我的博客</span>
+      <span><a href="/blog/rss.xml">RSS</a> · <a href="/blog/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

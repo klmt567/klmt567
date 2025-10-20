@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于我 — 我的博客</title>
+  <meta name="description" content="关于本站与作者。">
+  <link rel="canonical" href="/blog/about.html">
+  <link rel="icon" type="image/svg+xml" href="/blog/assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/blog/rss.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="关于我 — 我的博客">
+  <meta property="og:description" content="关于本站与作者。">
+  <meta property="og:url" content="/blog/about.html">
+  <meta property="og:image" content="/blog/assets/profile.jpg">
+  <link rel="stylesheet" href="/blog/styles.css">
+  <script defer src="/blog/main.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner" role="navigation" aria-label="主导航">
+      <a class="brand" href="/blog/">
+        <img src="/blog/assets/profile.jpg" alt="头像" width="40" height="40" loading="eager">
+        <span class="title">
+          <strong>我的博客</strong>
+          <span>记录技术与生活</span>
+        </span>
+      </a>
+      <nav class="primary-nav">
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="打开菜单">☰</button>
+        <div id="menu" class="menu" role="menubar">
+          <a role="menuitem" href="/blog/">首页</a>
+          <a role="menuitem" href="/blog/about.html" aria-current="page">关于</a>
+          <a role="menuitem" href="/blog/contact.html">联系</a>
+          <a role="menuitem" href="/blog/rss.xml">RSS</a>
+          <button id="theme-toggle" class="icon-btn" aria-label="切换主题">☀️</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="article" aria-label="关于我">
+      <header>
+        <h1>关于我</h1>
+        <p class="meta">你好！我是 K，一名专注用户体验的前端工程师。</p>
+      </header>
+      <div class="content">
+        <p>我热爱用原生技术构建快速、可靠且易维护的网页产品，关注可访问性与性能优化。空闲时喜欢阅读、骑行与摄影。</p>
+        <h2>技能</h2>
+        <ul>
+          <li>语义化 HTML、现代 CSS（Flex/Grid、变量、容器查询）、无障碍设计</li>
+          <li>原生 JavaScript、Web 性能优化、渐进增强</li>
+          <li>设计系统、组件化思维、可维护的代码风格</li>
+        </ul>
+        <h2>社交与联系</h2>
+        <p>
+          <a href="/blog/contact.html">联系页</a>包含我的邮箱与社媒链接。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row">
+      <span>© <span id="year"></span> 我的博客</span>
+      <span><a href="/blog/rss.xml">RSS</a> · <a href="/blog/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
