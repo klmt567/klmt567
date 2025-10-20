@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="scores">
+          <div id="score" aria-live="polite">Score: 0</div>
+          <div id="best" aria-live="polite">Best: 0</div>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-pause" class="btn" aria-label="Pause or Resume">Pause</button>
+          <button id="btn-restart" class="btn" aria-label="Restart (R)">Restart</button>
+        </div>
+      </header>
+
+      <main id="game-container">
+        <div class="canvas-wrap">
+          <canvas id="game" width="600" height="600" aria-label="Snake game canvas"></canvas>
+          <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true">
+            <div id="overlay-text" class="overlay-content"></div>
+          </div>
+        </div>
+
+        <section class="controls" aria-label="On-screen controls">
+          <div class="dpad">
+            <button id="btn-up" class="btn round" aria-label="Move up">▲</button>
+            <div class="middle-row">
+              <button id="btn-left" class="btn round" aria-label="Move left">◀</button>
+              <button id="btn-down" class="btn round" aria-label="Move down">▼</button>
+              <button id="btn-right" class="btn round" aria-label="Move right">▶</button>
+            </div>
+          </div>
+        </section>
+
+        <p class="help">
+          Controls: Arrow keys or WASD to move. Space to pause/resume. R to restart.
+        </p>
+      </main>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
