@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的博客 — 首页</title>
+  <meta name="description" content="一个简洁的个人博客，记录技术与生活。">
+  <link rel="canonical" href="/blog/">
+  <link rel="icon" type="image/svg+xml" href="/blog/assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/blog/rss.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="我的博客">
+  <meta property="og:description" content="一个简洁的个人博客，记录技术与生活。">
+  <meta property="og:url" content="/blog/">
+  <meta property="og:image" content="/blog/assets/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="我的博客">
+  <meta name="twitter:description" content="一个简洁的个人博客，记录技术与生活。">
+
+  <link rel="stylesheet" href="/blog/styles.css">
+  <script defer src="/blog/main.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "我的博客",
+    "url": "/blog/",
+    "inLanguage": "zh-CN",
+    "publisher": {"@type": "Person", "name": "K"},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "/blog/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type": "SiteNavigationElement", "position": 1, "name": "首页", "url": "/blog/"},
+      {"@type": "SiteNavigationElement", "position": 2, "name": "关于", "url": "/blog/about.html"},
+      {"@type": "SiteNavigationElement", "position": 3, "name": "联系", "url": "/blog/contact.html"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner" role="navigation" aria-label="主导航">
+      <a class="brand" href="/blog/">
+        <img src="/blog/assets/profile.jpg" alt="头像" width="40" height="40" loading="eager">
+        <span class="title">
+          <strong>我的博客</strong>
+          <span>记录技术与生活</span>
+        </span>
+      </a>
+      <nav class="primary-nav">
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="打开菜单">☰</button>
+        <div id="menu" class="menu" role="menubar">
+          <a role="menuitem" href="/blog/">首页</a>
+          <a role="menuitem" href="/blog/about.html">关于</a>
+          <a role="menuitem" href="/blog/contact.html">联系</a>
+          <a role="menuitem" href="/blog/rss.xml">RSS</a>
+          <button id="theme-toggle" class="icon-btn" aria-label="切换主题">☀️</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero" aria-label="个人简介">
+      <img src="/blog/assets/profile.jpg" alt="站长头像" width="64" height="64" loading="lazy">
+      <div>
+        <h1>你好，我是 K</h1>
+        <p>前端与产品爱好者，热衷简洁可用的设计与可访问的体验。</p>
+        <div class="tools" aria-label="常用技能">
+          <span class="tool-chip">HTML</span>
+          <span class="tool-chip">CSS</span>
+          <span class="tool-chip">JavaScript</span>
+          <span class="tool-chip">可访问性</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <label for="search" class="visually-hidden" style="position:absolute;left:-9999px;">搜索文章</label>
+      <input id="search" class="search-input" type="search" placeholder="搜索文章、标签..." autocomplete="off" aria-label="搜索文章">
+      <div id="tags" class="tags" aria-label="标签筛选"></div>
+    </div>
+
+    <section aria-label="最新文章">
+      <div id="posts-list" class="post-list">
+        <p>正在加载文章...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row">
+      <span>© <span id="year"></span> 我的博客</span>
+      <span><a href="/blog/rss.xml">RSS</a> · <a href="/blog/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
